@@ -1,4 +1,4 @@
-### Installation
+# Installation
 Traditionally, Rock Band and Guitar Hero-esque games have typically used REAPER for charting and mapping their songs. Encore is no different and this guide will primarily use REAPER to use charts. Other editors can be used but there's no guarantee they'll export and support plastic instrument rhythm games (other DAWs), and there's no chart editors (such as Moonscraper) that directly support Encore Pad parts that we know of.
 
 You can download REAPER and use its free trial [here](https://www.reaper.fm/). After the free trial is up... nothing happens, you can keep using the software as long as you like without penalty.
