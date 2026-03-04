@@ -27,6 +27,6 @@ Because REAPER is a DAW (Digital Audio Workstation), it can use VSTs and plugins
 Encore supports two chart formats, JSON and INI. JSON formats are depreciated however, as INI is used in almost every plastic instrument game and is generally more fleshed out. 
 
 Below is a Google Drive containing all of the project templates that is used for Encore, you should focus on either Multi-Game or Multi-Game-Simple for compatibility with other games. 
-Multi-Game was made from the [YARG REAPER template](https://github.com/shadowflower64/yarg-reaper-template) with it containing every rhythm game part in mind, as by nature is incredibly dense. Multi-Game-Simple, as the name suggests, has the most common parts in the template.
+Multi-Game was made from the [YARG REAPER template](https://github.com/shadowflower64/yarg-reaper-template) with it containing every rhythm game part in mind, and by nature is incredibly dense. Multi-Game-Simple, as the name suggests, has the most common parts in the template.
 
 [Encore Templates](https://drive.google.com/drive/folders/1AHLTynTHwzVogv2hT5UmN7Lzx24hWXrW?usp=drive_link)
