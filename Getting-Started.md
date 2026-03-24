@@ -22,7 +22,6 @@ Because REAPER is a DAW (Digital Audio Workstation), it can use VSTs and plugins
 
 ### Other Previewers and Plugins
 * [Chartchotic](https://github.com/noahbaxter/chartchotic) *** This is a VST chart previewer that prides itself on having a ton of functionality, _this doesn't support pad parts_.
-* [Chart Preview](https://github.com/noahbaxter/chart-preview) *** This is another VST chart previewer primarily for games like YARG and Clone Hero, _this doesn't support Pad parts_.
 
 
 ## Song Template Projects
