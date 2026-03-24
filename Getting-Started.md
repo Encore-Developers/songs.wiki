@@ -21,7 +21,9 @@ Because REAPER is a DAW (Digital Audio Workstation), it can use VSTs and plugins
 * [ReaPack](https://reapack.com/) *** ReaPack is a package manager for REAPER. This is primarily here because of _Spectracular!_, a tool that generates a spectrogram of the current time selection, being incredibly useful for transcribing songs and charting Classic Vocals / Pro Keys.
 
 ### Other Previewers and Plugins
-* [Chart Preview](https://github.com/noahbaxter/chart-preview) *** This is a VST chart previewer primarily for games like YARG and Clone Hero, _this doesn't support Pad parts_.
+* [Chartchotic](https://github.com/noahbaxter/chartchotic) *** This is a VST chart previewer that prides itself on having a ton of functionality, _this doesn't support pad parts_.
+* [Chart Preview](https://github.com/noahbaxter/chart-preview) *** This is another VST chart previewer primarily for games like YARG and Clone Hero, _this doesn't support Pad parts_.
+
 
 ## Song Template Projects
 Encore supports two chart formats, JSON and INI. JSON formats are depreciated however, as INI is used in almost every plastic instrument game and is generally more fleshed out. <br>
